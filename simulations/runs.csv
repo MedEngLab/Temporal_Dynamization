@@ -46,3 +46,13 @@ reference_Fwd-M15_Esoft1,reference rule base,Forward,M,15,110000.0,5090.0,0.6,0.
 reference_Rev-M15_lref0.6,reference rule base,Reverse,M,15,5090.0,110000.0,0.6,0.6,3.0,growth reference length,no
 reference_Rev-M15_lref1.0,reference rule base,Reverse,M,15,5090.0,110000.0,0.6,1.0,3.0,growth reference length,no
 reference_Rev-M15_Esoft1,reference rule base,Reverse,M,15,5090.0,110000.0,0.6,0.8,1.0,initial soft-tissue modulus,no
+crossovers-only_Rigid,higher crossovers only,Rigid,,,110000.0,110000.0,0.6,0.8,3.0,rule-base changes one at a time,no
+crossovers-only_Flex-M,higher crossovers only,Flexible,M,,5090.0,5090.0,0.6,0.8,3.0,rule-base changes one at a time,no
+crossovers-only_Flex-H,higher crossovers only,Flexible,H,,630.0,630.0,0.6,0.8,3.0,rule-base changes one at a time,no
+crossovers-only_Rev-M15,higher crossovers only,Reverse,M,15,5090.0,110000.0,0.6,0.8,3.0,rule-base changes one at a time,no
+crossovers-only_Rev-H15,higher crossovers only,Reverse,H,15,630.0,110000.0,0.6,0.8,3.0,rule-base changes one at a time,no
+rules-removed-only_Rigid,calcification rules removed only,Rigid,,,110000.0,110000.0,0.6,0.8,3.0,rule-base changes one at a time,no
+rules-removed-only_Flex-M,calcification rules removed only,Flexible,M,,5090.0,5090.0,0.6,0.8,3.0,rule-base changes one at a time,no
+rules-removed-only_Flex-H,calcification rules removed only,Flexible,H,,630.0,630.0,0.6,0.8,3.0,rule-base changes one at a time,no
+rules-removed-only_Rev-M15,calcification rules removed only,Reverse,M,15,5090.0,110000.0,0.6,0.8,3.0,rule-base changes one at a time,no
+rules-removed-only_Rev-H15,calcification rules removed only,Reverse,H,15,630.0,110000.0,0.6,0.8,3.0,rule-base changes one at a time,no

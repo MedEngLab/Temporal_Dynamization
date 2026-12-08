@@ -3,8 +3,8 @@ message: "If you use these data, please cite the article and the dataset."
 title: "Forward and reverse dynamization of a locking plate construct: simulation output data and rule base"
 type: dataset
 license: CC-BY-4.0
-version: "1.0"
-date-released: "2026-10-20"
+version: "1.1"
+date-released: "2026-12-08"
 authors:
   - family-names: "Wilhem"
     given-names: "Anders Jeppesen"

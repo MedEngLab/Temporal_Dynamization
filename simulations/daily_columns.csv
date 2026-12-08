@@ -22,6 +22,6 @@ hydrostatic_strain_p05,-,"5th percentile of the element hydrostatic strains (not
 hydrostatic_strain_p95,-,"95th percentile of the element hydrostatic strains (not volume-weighted)"
 distortional_strain_mean,-,"Volume-weighted mean distortional strain of the gap elements"
 distortional_strain_p95,-,"95th percentile of the element distortional strains (not volume-weighted)"
-stimulated_volume_fraction,-,"Volume fraction of the gap in which both |hydrostatic strain| and distortional strain reach the low/medium crossovers of the run's rule base (article Eq. 5): reference 0.0002 and 0.0003, high-threshold variant 0.00055 and 0.00055"
+stimulated_volume_fraction,-,"Volume fraction of the gap in which both |hydrostatic strain| and distortional strain reach the low/medium crossovers of the run's rule base (article Eq. 5): reference 0.0002 and 0.0003, high-threshold variant 0.00055 and 0.00055, higher crossovers only 0.00055 and 0.00055, calcification rules removed only 0.0002 and 0.0003"
 bony_bridging,-,"1 if a face-connected set of gap elements with modulus above 1250 MPa touches both bone faces, else 0"
 bridged_bony_area_fraction,-,"Area of a bone face in contact with such sets divided by the face area; smaller of the two faces"

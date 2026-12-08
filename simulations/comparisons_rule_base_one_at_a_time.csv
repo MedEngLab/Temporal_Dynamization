@@ -1,0 +1,29 @@
+measure,comparison,numerator_run_id,denominator_run_id,rule_base,R_0.6mm,delta,mesh_bound,resolved
+eta,Flex-M / Rigid,reference_Flex-M,reference_Rigid,reference rule base,2.4847,,,
+eta,Flex-M / Rigid,variant_Flex-M,variant_Rigid,high-threshold variant,2.2674,,,
+eta,Flex-M / Rigid,crossovers-only_Flex-M,crossovers-only_Rigid,higher crossovers only,2.8538,0.14407,0.41114,True
+eta,Flex-M / Rigid,rules-removed-only_Flex-M,rules-removed-only_Rigid,calcification rules removed only,1.9955,0.14407,0.2875,True
+eta,Flex-H / Rigid,reference_Flex-H,reference_Rigid,reference rule base,4.3563,,,
+eta,Flex-H / Rigid,variant_Flex-H,variant_Rigid,high-threshold variant,1.6434,,,
+eta,Flex-H / Rigid,crossovers-only_Flex-H,crossovers-only_Rigid,higher crossovers only,4.6405,0.14407,0.66856,True
+eta,Flex-H / Rigid,rules-removed-only_Flex-H,rules-removed-only_Rigid,calcification rules removed only,1.3845,0.14407,0.19946,True
+eta,Rev-M15 / Rigid,reference_Rev-M15,reference_Rigid,reference rule base,2.3364,,,
+eta,Rev-M15 / Rigid,variant_Rev-M15,variant_Rigid,high-threshold variant,1.6014,,,
+eta,Rev-M15 / Rigid,crossovers-only_Rev-M15,crossovers-only_Rigid,higher crossovers only,1.665,0.14407,0.23988,True
+eta,Rev-M15 / Rigid,rules-removed-only_Rev-M15,rules-removed-only_Rigid,calcification rules removed only,1.9267,0.14407,0.27758,True
+eta,Rev-H15 / Rigid,reference_Rev-H15,reference_Rigid,reference rule base,4.139,,,
+eta,Rev-H15 / Rigid,variant_Rev-H15,variant_Rigid,high-threshold variant,1.191,,,
+eta,Rev-H15 / Rigid,crossovers-only_Rev-H15,crossovers-only_Rigid,higher crossovers only,4.1067,0.14407,0.59166,True
+eta,Rev-H15 / Rigid,rules-removed-only_Rev-H15,rules-removed-only_Rigid,calcification rules removed only,1.3509,0.14407,0.19463,True
+eta,Flex-H / Flex-M,reference_Flex-H,reference_Flex-M,reference rule base,1.7533,,,
+eta,Flex-H / Flex-M,variant_Flex-H,variant_Flex-M,high-threshold variant,0.72478,,,
+eta,Flex-H / Flex-M,crossovers-only_Flex-H,crossovers-only_Flex-M,higher crossovers only,1.6261,0.14407,0.23427,True
+eta,Flex-H / Flex-M,rules-removed-only_Flex-H,rules-removed-only_Flex-M,calcification rules removed only,0.69379,0.14407,0.099954,True
+eta,Rev-M15 / Flex-M,reference_Rev-M15,reference_Flex-M,reference rule base,0.94031,,,
+eta,Rev-M15 / Flex-M,variant_Rev-M15,variant_Flex-M,high-threshold variant,0.70627,,,
+eta,Rev-M15 / Flex-M,crossovers-only_Rev-M15,crossovers-only_Flex-M,higher crossovers only,0.58345,0.14407,0.084058,True
+eta,Rev-M15 / Flex-M,rules-removed-only_Rev-M15,rules-removed-only_Flex-M,calcification rules removed only,0.96552,0.14407,0.1391,False
+eta,Rev-H15 / Flex-H,reference_Rev-H15,reference_Flex-H,reference rule base,0.95012,,,
+eta,Rev-H15 / Flex-H,variant_Rev-H15,variant_Flex-H,high-threshold variant,0.72471,,,
+eta,Rev-H15 / Flex-H,crossovers-only_Rev-H15,crossovers-only_Flex-H,higher crossovers only,0.88497,0.14407,0.1275,False
+eta,Rev-H15 / Flex-H,rules-removed-only_Rev-H15,rules-removed-only_Flex-H,calcification rules removed only,0.97574,0.14407,0.14058,False

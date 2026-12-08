@@ -35,3 +35,39 @@ high_threshold_variant,14,not low,,negative high,medium,not low,,not low,,endoch
 high_threshold_variant,15,not low,,negative medium,medium,not low,,not low,,endochondral ossification,endochondral ossification
 high_threshold_variant,16,low,high,negative medium,medium,not low,high,,,endochondral ossification,endochondral ossification
 high_threshold_variant,17,low,high,negative medium,low,not low,high,,,endochondral ossification,endochondral ossification
+higher_crossovers_only,1,,,not negative destructive,,,,,no change,no change,no change
+higher_crossovers_only,2,,,not positive destructive,,,,,no change,no change,no change
+higher_crossovers_only,3,,,not negative high,not high,low,not low,,increase,,
+higher_crossovers_only,4,,,not negative high,not high,medium,high,,increase,,
+higher_crossovers_only,5,,,not negative high,not high,high,,,increase,,
+higher_crossovers_only,6,,,negative high,,,,,decrease,,
+higher_crossovers_only,7,low,,negative medium,medium,high,,not low,,intramembranous ossification,
+higher_crossovers_only,8,low,,positive medium,medium,high,,not low,,intramembranous ossification,
+higher_crossovers_only,9,low,not high,negative high,not destructive,,,,,,chondrogenesis
+higher_crossovers_only,10,not low,,negative high,not destructive,,,,,,chondrogenesis
+higher_crossovers_only,11,high,,negative medium,not destructive,,,,,,chondrogenesis
+higher_crossovers_only,12,not low,,negative medium,low,not low,,not low,,endochondral ossification,endochondral ossification
+higher_crossovers_only,13,not low,,negative high,low,not low,,not low,,endochondral ossification,endochondral ossification
+higher_crossovers_only,14,not low,,negative high,medium,not low,,not low,,endochondral ossification,endochondral ossification
+higher_crossovers_only,15,not low,,negative medium,medium,not low,,not low,,endochondral ossification,endochondral ossification
+higher_crossovers_only,16,low,high,negative medium,medium,not low,high,,,endochondral ossification,endochondral ossification
+higher_crossovers_only,17,low,high,negative medium,low,not low,high,,,endochondral ossification,endochondral ossification
+higher_crossovers_only,18,not low,,low,not destructive,not low,,not low,,endochondral ossification,endochondral ossification
+higher_crossovers_only,19,not low,,positive medium,not destructive,not low,,not low,,endochondral ossification,endochondral ossification
+calcification_rules_removed_only,1,,,not negative destructive,,,,,no change,no change,no change
+calcification_rules_removed_only,2,,,not positive destructive,,,,,no change,no change,no change
+calcification_rules_removed_only,3,,,not negative high,not high,low,not low,,increase,,
+calcification_rules_removed_only,4,,,not negative high,not high,medium,high,,increase,,
+calcification_rules_removed_only,5,,,not negative high,not high,high,,,increase,,
+calcification_rules_removed_only,6,,,negative high,,,,,decrease,,
+calcification_rules_removed_only,7,low,,negative medium,medium,high,,not low,,intramembranous ossification,
+calcification_rules_removed_only,8,low,,positive medium,medium,high,,not low,,intramembranous ossification,
+calcification_rules_removed_only,9,low,not high,negative high,not destructive,,,,,,chondrogenesis
+calcification_rules_removed_only,10,not low,,negative high,not destructive,,,,,,chondrogenesis
+calcification_rules_removed_only,11,high,,negative medium,not destructive,,,,,,chondrogenesis
+calcification_rules_removed_only,12,not low,,negative medium,low,not low,,not low,,endochondral ossification,endochondral ossification
+calcification_rules_removed_only,13,not low,,negative high,low,not low,,not low,,endochondral ossification,endochondral ossification
+calcification_rules_removed_only,14,not low,,negative high,medium,not low,,not low,,endochondral ossification,endochondral ossification
+calcification_rules_removed_only,15,not low,,negative medium,medium,not low,,not low,,endochondral ossification,endochondral ossification
+calcification_rules_removed_only,16,low,high,negative medium,medium,not low,high,,,endochondral ossification,endochondral ossification
+calcification_rules_removed_only,17,low,high,negative medium,low,not low,high,,,endochondral ossification,endochondral ossification
