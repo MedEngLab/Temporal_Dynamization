@@ -1,0 +1,7 @@
+measure,comparison,numerator_run_id,denominator_run_id,load_history,R_0.6mm,delta,mesh_bound,resolved
+eta,Flex-M / Rigid,reference_Flex-M,reference_Rigid,constant load,2.4847,,,
+eta,Flex-M / Rigid,reference_Flex-M_ramp,reference_Rigid_ramp,load ramp,3.1233,0.14407,0.44998,True
+eta,Rev-M15 / Rigid,reference_Rev-M15,reference_Rigid,constant load,2.3364,,,
+eta,Rev-M15 / Rigid,reference_Rev-M15_ramp,reference_Rigid_ramp,load ramp,1.4779,0.14407,0.21293,True
+eta,Rev-M15 / Flex-M,reference_Rev-M15,reference_Flex-M,constant load,0.94031,,,
+eta,Rev-M15 / Flex-M,reference_Rev-M15_ramp,reference_Flex-M_ramp,load ramp,0.4732,0.14407,0.068173,True

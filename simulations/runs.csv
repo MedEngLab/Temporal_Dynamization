@@ -56,3 +56,6 @@ rules-removed-only_Flex-M,calcification rules removed only,Flexible,M,,5090.0,50
 rules-removed-only_Flex-H,calcification rules removed only,Flexible,H,,630.0,630.0,0.6,0.8,3.0,rule-base changes one at a time,no
 rules-removed-only_Rev-M15,calcification rules removed only,Reverse,M,15,5090.0,110000.0,0.6,0.8,3.0,rule-base changes one at a time,no
 rules-removed-only_Rev-H15,calcification rules removed only,Reverse,H,15,630.0,110000.0,0.6,0.8,3.0,rule-base changes one at a time,no
+reference_Rigid_ramp,reference rule base,Rigid,,,110000.0,110000.0,0.6,0.8,3.0,load rising during healing,no
+reference_Flex-M_ramp,reference rule base,Flexible,M,,5090.0,5090.0,0.6,0.8,3.0,load rising during healing,no
+reference_Rev-M15_ramp,reference rule base,Reverse,M,15,5090.0,110000.0,0.6,0.8,3.0,load rising during healing,no

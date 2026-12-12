@@ -1,7 +1,7 @@
 column,unit,definition
 day,-,"Simulated day (1 to 56)"
 plate_modulus_MPa,MPa,"Young's modulus of the plate on that day (110000 rigid construct; 5090 construct M; 630 construct H)"
-axial_load_N,N,"Axial load on the loaded end (30% of 70 kg body weight)"
+axial_load_N,N,"Axial load on the loaded end (30% of 70 kg body weight on every day; in the three load-ramp simulations, half of body weight x day / 49)"
 gap_closure_mm,mm,"Axial gap closure: difference of the mean axial displacements of the proximal and distal bone faces of the gap (article Eq. 1); plate in place"
 gap_closure_near_cortex_mm,mm,"Axial gap closure at the near cortex (plate side), 0.5 mm inside the bone surface in the plane of the plate and screw axes"
 gap_closure_far_cortex_mm,mm,"Axial gap closure at the far cortex, 0.5 mm inside the bone surface in the plane of the plate and screw axes"
