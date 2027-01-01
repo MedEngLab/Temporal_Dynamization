@@ -3,8 +3,13 @@ message: "If you use these data, please cite the article and the dataset."
 title: "Forward and reverse dynamization of a locking plate construct: simulation output data and rule base"
 type: dataset
 license: CC-BY-4.0
-version: "1.2.1"
+version: "1.2.2"
 date-released: "2027-01-01"
+doi: "10.5281/zenodo.25866709"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25866709"
+    description: "Concept DOI: all versions of the dataset; resolves to the latest version"
 authors:
   - family-names: "Wilhem"
     given-names: "Anders Jeppesen"
@@ -39,5 +44,7 @@ preferred-citation:
   journal: "Journal of the Mechanical Behavior of Biomedical Materials"
   doi: "10.1016/j.jmbbm.2026.107778"
   url: "https://doi.org/10.1016/j.jmbbm.2026.107778"
+  volume: 187
   start: "107778"
-  status: advance-online
+  year: 2027
+  month: 3
