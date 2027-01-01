@@ -3,8 +3,8 @@ message: "If you use these data, please cite the article and the dataset."
 title: "Forward and reverse dynamization of a locking plate construct: simulation output data and rule base"
 type: dataset
 license: CC-BY-4.0
-version: "1.2"
-date-released: "2026-12-12"
+version: "1.2.1"
+date-released: "2027-01-01"
 authors:
   - family-names: "Wilhem"
     given-names: "Anders Jeppesen"
@@ -12,8 +12,8 @@ authors:
     given-names: "Magnus Biørn"
   - family-names: "Nayak"
     given-names: "Gargi Shankar"
-  - family-names: "Cukovic"
-    given-names: "Sasa"
+  - family-names: "Ćuković"
+    given-names: "Saša"
   - family-names: "Rölfing"
     given-names: "Jan Duedal"
   - family-names: "Subburaj"
@@ -22,7 +22,7 @@ repository-code: "https://github.com/MedEngLab/Temporal_Dynamization"
 url: "https://github.com/MedEngLab/Temporal_Dynamization"
 preferred-citation:
   type: article
-  title: "Forward and Reverse Dynamization of Locking Plate Constructs: a 3D Mechanobiological Simulation of Osteotomy Healing"
+  title: "Forward and reverse dynamization of locking plate constructs: A 3D mechanobiological simulation of osteotomy healing"
   authors:
     - family-names: "Wilhem"
       given-names: "Anders Jeppesen"
@@ -30,12 +30,14 @@ preferred-citation:
       given-names: "Magnus Biørn"
     - family-names: "Nayak"
       given-names: "Gargi Shankar"
-    - family-names: "Cukovic"
-      given-names: "Sasa"
+    - family-names: "Ćuković"
+      given-names: "Saša"
     - family-names: "Rölfing"
       given-names: "Jan Duedal"
     - family-names: "Subburaj"
       given-names: "Karupppasamy"
   journal: "Journal of the Mechanical Behavior of Biomedical Materials"
-  year: 2026
-  status: submitted
+  doi: "10.1016/j.jmbbm.2026.107778"
+  url: "https://doi.org/10.1016/j.jmbbm.2026.107778"
+  start: "107778"
+  status: advance-online

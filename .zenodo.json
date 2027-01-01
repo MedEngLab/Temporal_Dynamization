@@ -1,0 +1,53 @@
+{
+  "title": "Forward and reverse dynamization of a locking plate construct: simulation output data and rule base",
+  "upload_type": "dataset",
+  "version": "1.2.1",
+  "access_right": "open",
+  "license": "cc-by-4.0",
+  "description": "<p>Simulation output and the tissue-differentiation rule base in machine-readable form for the article \"Forward and reverse dynamization of locking plate constructs: A 3D mechanobiological simulation of osteotomy healing\" (Journal of the Mechanical Behavior of Biomedical Materials, 107778, https://doi.org/10.1016/j.jmbbm.2026.107778).</p><p>The article simulated 56 days of healing of a plated 3 mm transverse osteotomy with a three-dimensional finite element model coupled with a fuzzy-logic model of tissue differentiation, and compared constant rigid fixation, constant flexible fixation, forward dynamization (rigid to flexible) and reverse dynamization (flexible to rigid). The package contains the 60 reported simulations (daily values on days 1 to 56, day-56 endpoints, callus stiffness in further loading modes, ratio comparisons with the mesh decision rule), element fields of the 22 main simulations, the finite element meshes, the construct calibration and the four rule bases (.fis) with their membership functions and rules. README.md describes every file.</p>",
+  "creators": [
+    {
+      "name": "Wilhem, Anders Jeppesen",
+      "affiliation": "Department of Mechanical and Production Engineering, Aarhus University, Denmark"
+    },
+    {
+      "name": "Madsen, Magnus Biørn",
+      "affiliation": "Department of Mechanical and Production Engineering, Aarhus University, Denmark"
+    },
+    {
+      "name": "Nayak, Gargi Shankar",
+      "affiliation": "University Medical Center of the Johannes Gutenberg University Mainz, Germany"
+    },
+    {
+      "name": "Ćuković, Saša",
+      "affiliation": "ETH Zurich, Switzerland"
+    },
+    {
+      "name": "Rölfing, Jan Duedal",
+      "affiliation": "Aarhus University Hospital, Denmark",
+      "orcid": "0000-0001-7934-2983"
+    },
+    {
+      "name": "Subburaj, Karupppasamy",
+      "affiliation": "Department of Mechanical and Production Engineering, Aarhus University, Denmark"
+    }
+  ],
+  "keywords": [
+    "fracture healing",
+    "dynamization",
+    "locking plate",
+    "mechanobiology",
+    "fuzzy logic",
+    "finite element analysis",
+    "osteotomy",
+    "simulation data"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.1016/j.jmbbm.2026.107778",
+      "relation": "isSupplementTo",
+      "resource_type": "publication-article",
+      "scheme": "doi"
+    }
+  ]
+}
