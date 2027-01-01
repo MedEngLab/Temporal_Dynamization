@@ -4,7 +4,7 @@ Simulation output and the tissue-differentiation rule base in machine-readable f
 
 > Anders Jeppesen Wilhem, Magnus Biørn Madsen, Gargi Shankar Nayak, Saša Ćuković, Jan Duedal Rölfing, Karupppasamy Subburaj (2027). Forward and reverse dynamization of locking plate constructs: A 3D mechanobiological simulation of osteotomy healing. *Journal of the Mechanical Behavior of Biomedical Materials* 187, 107778. https://doi.org/10.1016/j.jmbbm.2026.107778
 
-Dataset: Wilhem et al. (2026), version 1.2.2, https://github.com/MedEngLab/Temporal_Dynamization, archived on Zenodo: https://doi.org/10.5281/zenodo.25866709 (all versions; each version also has its own DOI, listed on that page). License: CC BY 4.0 (see `LICENSE`).
+Dataset: Wilhem et al. (2026), version 1.2.3, https://github.com/MedEngLab/Temporal_Dynamization, archived on Zenodo: https://doi.org/10.5281/zenodo.25866709 (all versions; each version also has its own DOI, listed on that page). License: CC BY 4.0 (see `LICENSE`).
 
 The article simulated 56 days of healing of a plated 3 mm transverse osteotomy with a three-dimensional finite element model coupled with a fuzzy-logic model of tissue differentiation. It compared constant rigid fixation, constant flexible fixation, forward dynamization (rigid to flexible) and reverse dynamization (flexible to rigid), with two flexible constructs (M, plate modulus 5.09 GPa; H, 0.63 GPa) and switch days 8 and 15. Section, equation and table numbers below refer to the article and its Supplementary Material. The simulation code is not part of this package.
 
@@ -92,6 +92,7 @@ Gmsh 4.1 meshes of the model (quadratic displacement elements were used on these
 - 1.2 (December 2026): added the three load-ramp simulations and `comparisons_load_history.csv`. The files of version 1.1 are unchanged, except `runs.csv` and `endpoints_day56.csv`, to which rows were added, `daily_columns.csv` (one definition extended), this file, `CITATION.cff` and `SHA256SUMS`.
 - 1.2.1 (January 2027): documentation only. The article reference with its DOI in this file and in `CITATION.cff`, and `.zenodo.json` for the archive on Zenodo. No data file changed.
 - 1.2.2 (January 2027): documentation only. The Zenodo DOI of the dataset in this file and in `CITATION.cff`, and the final reference of the article (volume 187, March 2027). No data file changed.
+- 1.2.3 (January 2027): documentation only. ORCID iDs of the authors in `CITATION.cff` and `.zenodo.json`. No data file changed.
 
 ## Checksums
 
